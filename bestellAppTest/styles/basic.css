@@ -1,0 +1,111 @@
+
+.contentWrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-grow: 1;
+  width: 100%;
+  height: 100vh;
+  background-image: url(../assets/pizza.jpg);
+  background-position: center;
+  background-size: cover;
+  z-index: -1; /* Hintergrund hinter alle anderen Elemente setzen */
+}
+.content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: calc(100% - 300px);
+  max-width: 1420px;
+  background-color: rgb(230, 158, 26);
+  height: 70vh;
+  border: 2px solid black;
+}
+.header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 112px;
+  width: 100%;
+  color: white;
+  background-color: orange;
+  z-index: 1;
+  position: absolute;
+  top: 0;
+  margin: 0;
+}
+.logo{
+  width: 150px;
+  height: 50px;
+}
+.burgerMenu{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 30px;
+  height: 25px;
+  position: absolute;
+  top: 70px;
+  right: 10px;
+  cursor: pointer;
+}
+.burgerLine{
+  width: 80%;
+  height: 3px;
+  background-color: rgba(33,33,33);
+  margin: 1px;
+}
+.dialog{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  width: 50%;
+  height: 80vh;
+  background-color: white;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.displayNone{
+  display: none;
+}
+.footer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: absolute;
+  bottom: 0;
+  height: 112px;
+  width: 100%;
+  background-color: orange;
+}
+.innerFooterContainer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.halfWidth{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+@media(max-width: 700px){
+   .contentWrapper{
+    align-items: center;
+  }
+  .content{
+    width: 80%;
+  }
+}
+@media(max-width:500px){
+  .footer{
+    flex-direction: column;
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,31 @@
+body{
+  margin: 0;
+  background-color: orange;
+  font-family: 'Open-Sans';
+}
+.btn{
+  font-size: 24px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: white;
+  border: none;
+}
+.btn:hover{
+  font-size: 28px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: all 0.2s
+}
+.input{
+  width: 8%;
+}
+@media(max-width: 1400px){
+  .input{
+    width: 20%;
+  }
+  .btn{
+    width: 30px;
+    height: 30px;
+  }
+}

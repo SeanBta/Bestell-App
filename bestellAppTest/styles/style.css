@@ -1,0 +1,41 @@
+@import url(./fonts.css);
+@import url(./menu.css);
+@import url(./assets.css);
+@import url(./basket.css);
+@import url(./basic.css);
+
+
+
+.halfWidthSpace{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 50%;
+}
+hr{
+  width: 100%;
+  height: 2px;
+}
+@media(max-width:1000px){
+  
+  .header2{
+    margin-top: 5px;
+    text-align: center;
+  }
+}
+
+@media(max-width: 800px){
+  h2{
+    font-size: 20px;
+  }
+  .logo{
+    width: 100px;
+    height: 75px;
+  }
+}
+@media(max-width: 500px){
+  .halfWidthSpace{
+    font-size: 16px;
+    flex-direction: column;
+  }
+}

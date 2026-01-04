@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestell App</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="icon" href="./assets/Material/Favicon/favicon-32x32.png" type="image/png">
+</head>
+<body onload="renderMenu(menu, 0)">
+  <div class="contentWrapper">
+   
+     <header class="header">
+    <div class="halfWidth">
+      <img class="logo" src="./assets/Material/Logo/Bestell App- Logo.svg" alt="logo">
+    </div>
+    <div class="halfWidth">
+    <h2>Frische Speisen zu dir nach Hause geliefert!</h2>
+    </div>
+  </header>
+    <div class="content" id="container">
+      <button onclick="openMenuDialog()" class="displayNone renderButtons" id="renderMenuDialog">Menüauswahl öffnen</button>
+      <dialog id="menuDialog">
+      </dialog>
+      <div class="buttonContainer" id="buttonContainer">
+      </div>
+      <div class="menu" id="menu">
+      </div>
+    <dialog id="dialog">
+    <button onclick="closeDialog()">Bestellübersicht</button>
+    </dialog>
+  </div>
+  <button id="warenKorbHeader" class="displayNone cartBtn" onclick="openDialog(event);">Warenkorb öffnen</button>
+   <div class="basketWrapper" id="warenkorbContainer">
+      
+      <div id="warenkorb" class="basket"></div>
+    </div>
+  <footer class="footer">
+    
+    <div class="innerFooterContainer">
+      <div class="halfWidth">
+        <img class="logo" src="./assets/Material/Logo/Bestell App- Logo.svg" alt="logo">
+      </div>
+      <div class="halfWidthSpace">
+        <h3>Instagram</h3>
+        <h3>Facebook</h3>
+        <h3>X</h3>
+      </div>
+    </div>
+  </footer>
+  </div>
+</body>
+<script src="./scripts/db.js"></script>
+<script src="./scripts/template.js"></script>
+<script src="./scripts/script.js"></script>
+
+</html>
+
